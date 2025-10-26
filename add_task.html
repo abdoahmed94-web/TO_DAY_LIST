@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add New Task</title>
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+
+  <div class="task-form">
+    <div class="header">
+      <h2>Add New Task</h2>
+      <p>Create a new task with details like priority, tags, and due date</p>
+    </div>
+
+    <form>
+      <label for="title">Title <span class="required">*</span></label>
+      <input type="text" id="title" placeholder="What do you want to do?" />
+      <small>Press Enter to add, Shift+Enter to add and stay open</small>
+
+      <label for="description">Description</label>
+      <textarea id="description" placeholder="Add more details..."></textarea>
+
+      <label for="date">Due Date</label>
+      <input type="date" id="date" />
+      <small>Pick a date or choose Today / Tomorrow</small>
+
+      <label>Priority</label>
+      <div class="priority">
+        <button type="button" class="low">Low</button>
+        <button type="button" class="medium active">Medium</button>
+        <button type="button" class="high">High</button>
+      </div>
+
+      <label for="tags">Tags</label>
+      <input type="text" id="tags" placeholder="Add tags..." />
+      <small>Press Enter to add tag. Max 6 tags.</small>
+
+      <label for="status">Status</label>
+      <select id="status">
+        <option>To Do</option>
+        <option>In Progress</option>
+      </select>
+
+      <div class="form-buttons">
+        <button type="submit" class="add-btn">Add Task</button>
+        <button type="button" class="cancel-btn">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

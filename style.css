@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  background-color: #fff;
+}
+
+.big {
+  display: flex;
+  height: 100vh;
+  padding-left: 255.2px; 
+}
+
+aside {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 255.2px;
+  height: 100vh;
+  background-color: #FAFAFA;
+  border-right: 2px solid #D4D4D8;
+}
+
+
+.asd {
+  padding: 24px;
+  padding-bottom: 10px;
+  border-bottom: 0.8px solid #D4D4D8;
+  margin-bottom: 15px;
+  gap: 2px;
+}
+
+.asd h1 {
+  width: 175px;
+  height: 45px;
+  padding-bottom: 0;
+  margin: 0;
+  font-weight: 700;
+  font-size: 28px;
+  color: #000;
+}
+
+.bt11 {
+  margin-left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px; 
+}
+.bt11:hover{
+  box-shadow: 5px 5px 5px #657876;
+  border-radius: 8px;
+  width: 120px;
+}
+
+.bt11 button {
+  border: none;
+  background: none;
+  font-size: 16px;
+}
+
+.bt11 i {
+  font-size: 18px;
+}
+
+.MyDay,
+.imp,
+.pla,
+.tas {
+  display: none;
+  margin: 20px;
+  flex: 1;
+}
+
+.logo{
+  display: flex;
+}
+
+.sun{
+  margin: 10px;
+  font-size: 28px;
+  text-align: center;
+  padding-top: 10px;
+  border-radius: 8px;
+  color: white;
+  background-color: #5EB1EF;
+  width: 48px;
+  height: 48px;
+  margin-top: 1px;
+}
+
+.h{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.h p{
+  font-size: 14px;
+  color: #737373;
+}
+
+.TOP{
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  margin-left: 1px;
+}
+
+.op{
+  margin-left: auto;
+}
+
+.op button{
+  border: none;
+  margin-top: 3px;
+  background-color: #22C55E;
+  color: white;
+  width: 110.3px;
+  height: 36px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.progress {
+  margin-top: 20px;
+  background: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius:5px ;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.ps{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ps p{
+  font-size: 16px;
+  color: #737373;
+}
+
+.ps span{
+  font-weight: 400;
+  font-size: 16px;
+  color: #0A0A0A;
+}
+
+.bar {
+  height: 10px;
+  background: #17171733;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+
+.fill {
+  height: 100%;
+  width: 20%; 
+  background: black;
+  border-radius: 5px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 15px;
+  border: 1px solid #E5E5E5;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.task input {
+  margin-right: 10px;
+}
+
+.text{
+  display: flex;
+  flex-direction:column ;
+  gap: 5px;
+  margin-left: 10px;
+}
+
+._11{
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #0A0A0A;
+}
+
+._22{
+  font-size: 12px;
+  color: #737373;
+}
+
+.text span{
+  font-size: 12px;
+  color: #DC2626;
+}
+
+.star{
+  margin-left: auto;
+  font-size: 20px;
+}
+
+.logo .star{
+  margin: 10px;
+  font-size: 28px;
+  text-align: center;
+  padding-top: 10px;
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.71);
+  background-color: #FE9A00;
+  width: 48px;
+  height: 48px;
+  margin-top: 1px;
+}
+
+.pla .TOP .logo .star{
+  background-color: #0D74CE ;
+}
+
+.over p,
+.over2 p,
+.over3 p,
+.over4 p{
+  font-size: 16px;
+  margin: 20px;
+}
+
+.over span,
+.over2 span,
+.over3 span,
+.over4 span{
+  background-color: #F5F5F5;
+  color: #737373;
+  font-size: 12px;
+  border: solid #F5F5F5 1px;
+}
+
+.tas .TOP .logo .star{
+  background-color: #113264 ;
+}
+
+.oo{
+  background-color: #F5F5F5;
+  border: 1px #F5F5F5 solid;
+  border-radius: 3px;
+  height: 35px;
+  width: fit-content;
+  display: flex;
+  gap: 10px;
+  margin-left: 26px;
+  margin-bottom: 46px;
+}
+
+.oo button{
+  border: none;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-radius: 5px;
+  background-color: #F5F5F5; 
+  color: black; 
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(154, 126, 126, 0.3);
+}
+
+.tas1 p{
+  font-size: 16px;
+  margin: 20px;
+}
+
+.tas1 span{
+  background-color: #F5F5F5;
+  color: #737373;
+  font-size: 12px;
+  border: solid #F5F5F5 1px;
+}
+.aaa{
+  display: none;
+}
+.bbb{
+  display: none;
+}

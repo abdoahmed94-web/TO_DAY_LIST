@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To_Day_list</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <div class="big">
+    <aside>
+      <div class="asd">
+        <h1>MyDay Web</h1>
+      </div>
+
+      <div class="btn">
+        <div class="bt11">
+          <i class="fa-solid fa-house"></i>
+          <button id="btnMyDay">My Day</button>
+        </div>
+        <div class="bt11">
+          <i class="fa-regular fa-star"></i>
+          <button id="btnimp">Important</button>
+        </div>
+        <div class="bt11">
+          <i class="fa-regular fa-calendar"></i>
+          <button id="btnpl">Planned</button>
+        </div>
+        <div class="bt11">
+          <i class="fa-regular fa-square-check"></i>
+          <button id="btnts">All Tasks</button>
+        </div>
+      </div>
+    </aside>
+                  <!-- part my day -->
+    <main id="maincontent" class="MyDay">
+      <div class="TOP">
+        <div class="logo">
+          <div class="sun">
+            <i class="fa-regular fa-sun"></i>
+          </div>
+          <div class="h">
+            <h2>My Day</h2>
+            <p>Tuesday, October 7</p>
+          </div>
+        </div>
+        <div class="op">
+          <a href="/add_task.html">
+          <button>+ Add Task</button>
+          </a>
+        </div>
+      </div>
+
+      <div class="progress">
+        <div class="ps">
+          <p>Today's Progress</p>
+          <span>0 of 2 completed</span>
+        </div>
+        <div class="bar">
+          <div class="fill"></div>
+        </div>
+      </div>
+
+      <div class="task">
+        <input type="checkbox">
+        <div class="text">
+          <h3 class="_11">Client meeting preparation</h3>
+          <p class="_22">Work <span><i class="fa-regular fa-calendar"></i> Today</span></p>
+        </div>
+        <div class="star">
+          <i class="fa-solid fa-star" style="color: #FFB900;"></i>
+        </div>
+      </div>
+
+      <div class="task">
+        <input type="checkbox">
+        <div class="text">
+          <h3 class="_11">Front End Campus</h3>
+          <p class="_22">Work <span><i class="fa-regular fa-calendar"></i> Today</span></p>
+        </div>
+      </div>
+    </main>
+    <!-- part of important -->
+    <main id=maincontent2 class="imp">
+    <div class="TOP">
+  <div class="logo">
+    <div class="star">
+    <i class="fa-solid fa-star" style="color: #ffffff;"></i>
+    </div>
+    <div class="h">
+      <h2>Important</h2>
+      <p>5 tasks starred</p>
+    </div>
+    </div>
+    <div class="op">
+      <a href="/add_task.html">
+    <button>+ Add Task</button>
+    </a>
+    </div>
+  </div>
+    <div class="progress">
+    <div class="ps">
+    <p>Today's Progress</p>
+    <span>0 of 5 completed</span>
+    </div>
+  </div>
+  <div class="task">
+  <input type="checkbox">
+  <div class="text">
+    <h3 class="_11">Design new landing page</h3>
+    <p class="_22">Work <span><i class="fa-regular fa-calendar"></i>  oct 6</span></p>
+  </div>
+  <div class="star">
+    <i class="fa-solid fa-star" style="color: #FFB900;"></i>
+  </div>
+  </div>
+  
+  <div class="task">
+  <input type="checkbox">
+  <div class="text">
+    <h3 class="_11">Fix critical bug in production</h3>
+    <p class="_22">Work <span><i class="fa-regular fa-calendar"></i>  oct 6</span></p>
+  </div>
+   <div class="star">
+    <i class="fa-solid fa-star" style="color: #FFB900;"></i>
+  </div>
+  </div>
+  <div class="task">
+  <input type="checkbox">
+  <div class="text">
+    <h3 class="_11">Buy grocerice</h3>
+    <p class="_22">personal <span><i class="fa-regular fa-calendar"></i>  oct 6</span></p>
+  </div>
+   <div class="star">
+    <i class="fa-solid fa-star" style="color: #FFB900;"></i>
+  </div>
+  </div>
+  <div class="task">
+  <input type="checkbox">
+  <div class="text">
+    <h3 class="_11">Cilent meeting preparation</h3>
+    <p class="_22">Work <span><i class="fa-regular fa-calendar"></i> Today</span></p>
+  </div>
+   <div class="star">
+    <i class="fa-solid fa-star" style="color: #FFB900;"></i>
+  </div>
+  </div>
+  <div class="task">
+  <input type="checkbox">
+  <div class="text">
+    <h3 class="_11">Plen weekend trip</h3>
+    <p class="_22">personal <i class="fa-regular fa-calendar"></i> Today</p>
+  </div>
+   <div class="star">
+    <i class="fa-solid fa-star" style="color: #FFB900;"></i>
+  </div>
+  </div>
+</main>
+    <!-- part of planned -->
+
+<main id=maincontent3 class="pla">
+<div class="TOP">
+  <div class="logo">
+    <div class="star">
+    <i class="fa-regular fa-calendar" style="color: #ffffff;"></i>
+    </div>
+    <div class="h">
+      <h2>Planned</h2>
+      <p>9 tasks scheduled</p>
+    </div>
+    </div>
+    <div class="op">
+      <a href="/add_task.html">
+    <button>+ Add Task</button>
+    </a>
+    </div>
+  </div>
+  <div class="over">
+    <p>Overdue <span>3</span></p>
+  </div>
+  <div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Design new landing page</h3>
+<p class="_22">Work <span><i class="fa-regular fa-calendar"></i>  oct 6</span></p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+  <div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Fix critical bug in production</h3>
+<p class="_22">Work <span><i class="fa-regular fa-calendar"></i>  oct 6</span></p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+  <div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Buy groceries</h3>
+<p class="_22">Personal <span><i class="fa-regular fa-calendar"></i>  oct 6</span></p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+<div class="over2">
+  <p>Today <span>2</span></p>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Client meeting preparation</h3>
+<p class="_22">Work <span><i class="fa-regular fa-calendar"></i>  Today</span></p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Front End Campus</h3>
+<p class="_22">Work <span><i class="fa-regular fa-calendar"></i>  Today</span></p>
+</div>
+
+</div>
+<div class="over3">
+  <p>Tomorrow <span>1</span></p>
+</div>
+
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Review pull requests</h3>
+<p class="_22">Work <i class="fa-regular fa-calendar"></i>  oct 8</p>
+</div>
+</div>
+<div class="over4">
+  <p>This Week <span>3</span></p>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Update documentation</h3>
+<p class="_22">Work <i class="fa-regular fa-calendar"></i>  oct 12</p>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Schedule dentist appointment</h3>
+<p class="_22">Personal <i class="fa-regular fa-calendar"></i>  oct 9</p>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Plan weekend trip</h3>
+<p class="_22">Personal <i class="fa-regular fa-calendar"></i>  oct 10</p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+
+</main>
+    <!-- part of all task -->
+
+<main id="maincontent4" class="tas">
+  <div class="TOP">
+  <div class="logo">
+    <div class="star">
+    <i class="fa-regular fa-square-check" style="color: #ffffff;"></i>
+    </div>
+    <div class="h">
+      <h2>All TASKS</h2>
+      <p>11 total . 2 completed</p>
+    </div>
+    </div>
+       <div class="op">
+        <a href="/add_task.html">
+    <button>+ Add Task</button>
+    </a>
+    </div>
+  </div>
+  <div class="oo">
+    <button id="aaa1">All</button>
+    <button id="bbb1">Work</button>
+    <button id="ccc1">Personal</button>
+  </div>
+<div id="op8" class="aaa">
+    <div id="tes11" class="tas1">
+  <p>Work <span>8</span></p>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Design new landing page</h3>
+<p class="_22" style="color: #DC2626;"><i class="fa-regular fa-calendar"></i>  oct 6</p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Review pull requests</h3>
+<p class="_22" style="color: #737373;"><i class="fa-regular fa-calendar"></i>  oct 8</p>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Update documentation</h3>
+<p class="_22" style="color: #737373;"><i class="fa-regular fa-calendar"></i>  oct 12</p>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Fix critical bug in production</h3>
+<p class="_22" style="color: #DC2626;"><i class="fa-regular fa-calendar"></i>  oct 5</p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11" style="color: #737373;"><del>Setup CI/CD pipeline</del></h3>
+<p class="_22" style="color: #737373;"><i class="fa-regular fa-calendar"></i>  oct 5</p>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Client meeting preparation</h3>
+<p class="_22" style="color: #DC2626;"><i class="fa-regular fa-calendar"></i>  Today</p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11" style="color: #737373;"><del>Read monthly reports</del></h3>
+<p class="_22" style="color: #737373;"><i class="fa-regular fa-calendar"></i>  oct 6</p>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Front End Campus</h3>
+<p class="_22" style="color: #DC2626;"><i class="fa-regular fa-calendar"></i>  Today</p>
+</div>
+</div>
+</div>
+<div id="ob9" class="bbb">
+<div id="tes22" class="tas1">
+<p>Personal <span>3</span></p>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Buy groceries</h3>
+<p class="_22" style="color: #DC2626;"><i class="fa-regular fa-calendar"></i>  oct 6</p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Schedule dentist appointment</h3>
+<p class="_22" style="color: #737373;"><i class="fa-regular fa-calendar"></i>  oct 9</p>
+</div>
+</div>
+<div class="task">
+<input type="checkbox">
+<div class="text">
+<h3 class="_11">Plan weekend trip</h3>
+<p class="_22" style="color: #737373;"><i class="fa-regular fa-calendar"></i>  oct 10</p>
+</div>
+<div class="star">
+<i class="fa-solid fa-star" style="color: #FFB900;"></i>
+</div>
+</div>
+</div>
+</div>
+</main>
+  </div>
+
+  <script src="/main.js"></script>
+</body>
+</html>
